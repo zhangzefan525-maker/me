@@ -560,7 +560,7 @@ export default function Home() {
                       <div key={key} className="border-l-2 border-corporate/20 pl-4">
                         <h4 className="font-medium text-slate-900 mb-3">{feature.title}</h4>
                         <ul className="space-y-2">
-                          {feature.specs.map((spec, i) => (
+                          {feature.specs.map((spec: any, i: number) => (
                             <li key={i} className="flex items-start gap-2 text-sm text-slate-600">
                               <span className="text-corporate mt-0.5">•</span>
                               <span>{spec}</span>
